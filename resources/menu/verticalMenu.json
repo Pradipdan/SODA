@@ -1,0 +1,102 @@
+{
+  "menu": [
+    {
+      "url": "dashboard",
+      "name": "Dashboard",
+      "icon": "menu-icon tf-icons ti ti-smart-home",
+      "slug": "dashboard"
+    },
+    {
+      "name": "SODA",
+      "icon": "menu-icon tf-icons ti ti-trophy",
+      "slug": "soda",
+      "submenu": [
+        {
+          "url": "oneday-matches",
+          "name": "ONEDAY",
+          "slug": "oneday-matches.index"
+        },
+        {
+          "url": "test-matches",
+          "name": "TEST",
+          "slug": "test-matches.index"
+        },
+        {
+          "url": "match-sessions",
+          "name": "SESSION",
+          "slug": "match-sessions.index"
+        }
+      ]
+    },
+    {
+      "url": "parties",
+      "name": "Party",
+      "icon": "menu-icon tf-icons ti ti-users",
+      "slug": "parties.index"
+    },
+    {
+      "name": "Report",
+      "icon": "menu-icon tf-icons ti ti-file-analytics",
+      "slug": "reports",
+      "submenu": [
+        {
+          "url": "reports/ledger-account",
+          "name": "Ledger Account",
+          "slug": "ledger-account.index"
+        },
+        {
+          "url": "reports/havala-account",
+          "name": "Havala Account",
+          "slug": "havala-account.index"
+        },
+        {
+          "url": "reports/trial-balance",
+          "name": "Trial Balance",
+          "slug": "trial-balance.index"
+        },
+        {
+          "url": "reports/havala-report",
+          "name": "Havala Report",
+          "slug": "havala-report.index"
+        },
+        {
+          "url": "reports/select-match",
+          "name": "Select Match",
+          "slug": "select-match.index"
+        }
+      ]
+    },
+    {
+      "name": "Utility",
+      "icon": "menu-icon tf-icons ti ti-settings",
+      "slug": "utility",
+      "submenu": [
+        {
+          "url": "users",
+          "name": "Users",
+          "slug": "users.index"
+        },
+        {
+          "url": "utility/quick-add-party",
+          "name": "Quick Add Party",
+          "slug": "quick-add-party.index"
+        },
+        {
+          "url": "utility/match-recall",
+          "name": "Match Recall",
+          "slug": "match-recall.index"
+        },
+        {
+          "url": "reports/interest-calculation",
+          "name": "Interest Calculation",
+          "slug": "interest-calculation.index"
+        },
+        {
+          "url": "utility/import-party",
+          "name": "Import Party",
+          "slug": "import-party.index"
+        }
+      ]
+    }
+  ]
+}

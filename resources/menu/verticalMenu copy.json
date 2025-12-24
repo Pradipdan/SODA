@@ -1,0 +1,45 @@
+{
+  "menu": [
+    {
+      "url": "dashboard",
+      "name": "Dashboard",
+      "icon": "menu-icon tf-icons ti ti-smart-home",
+      "slug": "dashboard"
+    },
+    {
+      "menuHeader": "User Management"
+    },
+    {
+      "url": "users",
+      "name": "Users",
+      "icon": "menu-icon tf-icons ti ti-users",
+      "slug": "users",
+      "permission": "user-list"
+    },
+    {
+      "url": "roles",
+      "name": "Roles",
+      "icon": "menu-icon tf-icons ti ti-shield",
+      "slug": "roles",
+      "permission": "role-list"
+    },
+    {
+      "url": "email-campaigns",
+      "name": "Email Campaigns",
+      "icon": "menu-icon tf-icons ti ti-mail",
+      "slug": "email-campaigns"
+    },
+    {
+      "url": "customers",
+      "name": "Customers",
+      "icon": "menu-icon tf-icons ti ti-user-plus",
+      "slug": "customers"
+    },
+    {
+      "url": "parties",
+      "name": "Parties",
+      "icon": "menu-icon tf-icons ti ti-users-group",
+      "slug": "parties"
+    }
+  ]
+}
